@@ -73,5 +73,5 @@ local function LoadTrack(id)
     return newTrack
 end
 
-local EmoteId = 71245818535880
+local EmoteId = 139092694533784
 LoadTrack(EmoteId)
